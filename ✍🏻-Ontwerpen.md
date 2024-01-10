@@ -1,4 +1,4 @@
-📅 10-01-2023 | Schetsen
+# 📅 10-01-2023 | Schetsen
 
 Ik heb twee ontwerpen gemaakt, eentje wat meer basic en de ander wat uitdagende. Mocht het uitdagende project mij niet lukken, kan ik terugvallen op het basic design.
 
