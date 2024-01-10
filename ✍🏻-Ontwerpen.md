@@ -10,7 +10,7 @@ Ik heb twee ontwerpen gemaakt, eentje wat meer basic en de ander wat uitdagende.
 
 ![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/68ef582a-129b-4ca8-a005-1a6b20a0fb08)
 
-📅 10-01-2023 | Breakpoint & Media Queries
+# 📅 10-01-2023 | Breakpoint & Media Queries
 
 Wij hebben van de opdrachtgever een styleguide gehad en hierin zijn ook de media queries bepaald. Deze heb ik dan ook verwerkt in mijn schets. 
 
