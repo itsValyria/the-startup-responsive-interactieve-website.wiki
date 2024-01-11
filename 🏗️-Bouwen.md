@@ -68,3 +68,9 @@ Vandaag ben ik begonnen bij de basis en heb ik de fonts, kleuren en media querie
   
 }
 ```
+
+# 📅 10-01-2023 | V1 Tijdlijn concept
+
+Vandaag heb ik een eerste versie van de website gebouwd volgens het tijdlijn idee. Deze is alleen nog repsonsive op mobiel.
+
+![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/41fc67d2-a163-48fa-9da7-b90a81db5a1b)
