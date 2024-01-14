@@ -79,12 +79,12 @@ Vandaag heb ik een eerste versie van de website gebouwd volgens het tijdlijn ide
 
 Tijdens de check-in met Unc Inc op 11 januari bleek dat zij toch wel van het idee tijdlijn af wilden, daarom ben ik opnieuw begonnen. Ook kwamen zij met een nieuw idee voor mobiel, namelijk een slideshow/carrousel en een number count die gebeurt wanneer de scores in de viewport komen. Het is mij nog niet gelukt om de carrousel meerdere keren terug te laten komen op de website, omdat ze dan allemaal tegelijk gaan. Hier ga ik de komende week aan werken.
 
-Uiteindelijk is dit dan het resultaat tot nu toe:
+### Uiteindelijk is dit dan het resultaat tot nu toe:
 
 ![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/67532f34-faa6-4ee4-b469-a635353cea27)
 ![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/9a6c4ec5-d290-4401-ae80-bd1886e50f0c)
 
 
-Bronnen:
+### Bronnen:
 https://codepen.io/akhijannat/pen/JjYQgNK <br>
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_slideshow
