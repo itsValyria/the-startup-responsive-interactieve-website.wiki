@@ -94,4 +94,8 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_slideshow
 Vandaag heb ik de carrousels op de website af gemaakt. Door de carrousels speciale classes te geven en deze aan te roepen in de JavaScript is het gelukt om de carrousels los van elkaar te laten werken. Volgende stap, MEDIA QUERIES!
 
 # 📅 18-01-2023 | Media Queries
+Vandaag heb ik alle media queries gecode, en ook nog eens goed gekeken naar margins en line height zodat de pagina er nog cleaner uit ziet. Het eindresultaat voor PC is dit geworden:
 
+![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/65a51c7f-9abb-48ec-bf97-aadc0fdb83fe)
+
+Op naar de code review vrijdag!
