@@ -17,3 +17,6 @@ Wij hebben van de opdrachtgever een styleguide gehad en hierin zijn ook de media
 ![Untitled_Artwork 2](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/bb5f14ad-e7a9-4591-95d1-e2739eae4c57)
 
 # 📅 17-01-2023 | Wireflow
+Vandaag heb ik naar aanleiding van de les maandag een Wireflow gemaakt voor de twee animaties/interacties op de webpagina. Dit zijn een nummer counter en een carrousel.
+
+![Untitled_Artwork](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/4d11a690-f363-4b22-8785-e15c85eb21e9)
