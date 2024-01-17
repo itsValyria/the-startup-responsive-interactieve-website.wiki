@@ -15,3 +15,5 @@ Ik heb twee ontwerpen gemaakt, eentje wat meer basic en de ander wat uitdagende.
 Wij hebben van de opdrachtgever een styleguide gehad en hierin zijn ook de media queries bepaald. Deze heb ik dan ook verwerkt in mijn schets. 
 
 ![Untitled_Artwork 2](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/bb5f14ad-e7a9-4591-95d1-e2739eae4c57)
+
+# 📅 17-01-2023 | Wireflow
