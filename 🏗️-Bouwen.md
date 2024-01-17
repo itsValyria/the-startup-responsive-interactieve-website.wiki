@@ -88,3 +88,10 @@ Tijdens de check-in met Unc Inc op 11 januari bleek dat zij toch wel van het ide
 ### Bronnen:
 https://codepen.io/akhijannat/pen/JjYQgNK <br>
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_slideshow
+
+# 📅 17-01-2023 | Carrousel afmaken
+
+Vandaag heb ik de carrousels op de website af gemaakt. Door de carrousels speciale classes te geven en deze aan te roepen in de JavaScript is het gelukt om de carrousels los van elkaar te laten werken. Volgende stap, MEDIA QUERIES!
+
+# 📅 18-01-2023 | Media Queries
+
