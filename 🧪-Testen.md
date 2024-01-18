@@ -38,4 +38,11 @@ Met bovenstaande aanpassing scoort de pagina nu 100 op de lighthouse test! Woop 
 
 ![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/431fed48-e8cc-4af0-9bda-c810bf4195f8)
 
+# 📅 XX-01-2023 | Tab Test
+
+
+
+# 📅 XX-01-2023 | Screenreader Test
+
+
 
