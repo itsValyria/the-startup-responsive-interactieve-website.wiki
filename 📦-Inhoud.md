@@ -2,6 +2,8 @@
 
 Dit is de repo van mijn opdracht voor Unc Inc. 
 
+![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/fd2f69a2-2a1b-41fe-855f-cdb5f18fc565)
+
 Voor een beknopte samenvatting van dit project verwijs ik je naar de [Read Me](https://github.com/itsValyria/the-startup-responsive-interactieve-website/blob/main/README.md). 
 
 Mocht je meer informatie in detail willen, dan raad ik je aan om een kijkje te nemen in de wiki.
