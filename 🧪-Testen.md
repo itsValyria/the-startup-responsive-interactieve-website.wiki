@@ -1,6 +1,6 @@
 # 📅 19-01-2023 | User Test
 
-Vandaag doen we in de klas een User Test. Ik heb mijn User Test gedaan met Lisa en Anne. Ik heb besloten om de website te testen op mobiel formaat, omdat er op de laptop gewoon letterlijk 0 interactie plaatsvindt.
+Vandaag doen we in de klas een User Test. Ik heb besloten om de website te testen op mobiel formaat, omdat er op de laptop gewoon letterlijk 0 interactie plaatsvindt.
 
 ### Dingen die ik wil testen
 * Is het duidelijk waar de website over gaat/bedoeld is?
@@ -18,7 +18,12 @@ Vandaag doen we in de klas een User Test. Ik heb mijn User Test gedaan met Lisa 
 Ik heb de scenario's geproeftest en dit ging goed. Voor mij zien de scenario's er logisch uit. Echter heb ik natuurlijk zelf de website gebouwd, dus natuurlijk voelt het daarom voor mij logisch aan. De echte User Test moet uitwijzen of de site en scenarios goed zijn!
 
 ### User Test
-
+1. 
+2.
+3.
+4.
+5.
+6.
 
 # 📅 18-01-2023 | Lighthouse Test
 
