@@ -6,24 +6,14 @@ Vandaag doen we in de klas een User Test. Ik heb besloten om de website te teste
 * Is het duidelijk waar de website over gaat/bedoeld is?
 * Is de carrousel makkelijk te gebruiken?
 
-### Scenarios
-1. Je opent de website op je mobiel.
-2. Je leest eerst de intro om te kijken waar de webpagina over gaat.
-3. Je leest verder, en scrollt naar beneden.
-4. Je komt de eerste carrousel tegen, en leest alle items die deze carrousel heeft.
-5. Je doet dit ook bij de andere 4 carrousels en werkt op die manier naar beneden.
-6. Je leest de outro.
+### Scenario
+Als potentiele klant van Unc Inc wil je meer informatie van hun manier van werken, en daarom bezoek je deze pagina. Je leest alle informatie die beschikbaar is.
 
 ### Proeftest
 Ik heb de scenario's geproeftest en dit ging goed. Voor mij zien de scenario's er logisch uit. Echter heb ik natuurlijk zelf de website gebouwd, dus natuurlijk voelt het daarom voor mij logisch aan. De echte User Test moet uitwijzen of de site en scenarios goed zijn!
 
 ### User Test
-1. 
-2.
-3.
-4.
-5.
-6.
+
 
 # 📅 18-01-2023 | Lighthouse Test
 
