@@ -10,7 +10,7 @@ Vandaag doen we in de klas een User Test. Ik heb besloten om de website te teste
 Als potentiele klant van Unc Inc wil je meer informatie van hun manier van werken, en daarom bezoek je deze pagina. Je leest alle informatie die beschikbaar is.
 
 ### Proeftest
-Ik heb de scenario's geproeftest en dit ging goed. Voor mij zien de scenario's er logisch uit. Echter heb ik natuurlijk zelf de website gebouwd, dus natuurlijk voelt het daarom voor mij logisch aan. De echte User Test moet uitwijzen of de site en scenarios goed zijn!
+Ik heb het geproeftest en dit ging goed. Voor mij ziet het scenario er logisch uit. Echter heb ik natuurlijk zelf de website gebouwd, dus natuurlijk voelt het daarom voor mij logisch aan. De echte User Test moet uitwijzen of de site en het scenario goed zijn!
 
 ### User Test
 
