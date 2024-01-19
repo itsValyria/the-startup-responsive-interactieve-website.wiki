@@ -13,7 +13,7 @@ Als potentiele klant van Unc Inc wil je meer informatie van hun manier van werke
 Ik heb het geproeftest en dit ging goed. Voor mij ziet het scenario er logisch uit. Echter heb ik natuurlijk zelf de website gebouwd, dus natuurlijk voelt het daarom voor mij logisch aan. De echte User Test moet uitwijzen of de site en het scenario goed zijn!
 
 ### User Test
-
+Lisa heeft voor mij de user test gedaan, dit ging eigenlijk zonder problemen. De enige vraag die ze had was of het menu het ook echt deed, maar dat was meer vanuit interesse dan vanuit het scenario. Het menu was geen deel van de opdracht voor de opdrachtgever, wij mochten een dummy maken.
 
 # 📅 18-01-2023 | Lighthouse Test
 
