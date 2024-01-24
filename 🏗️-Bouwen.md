@@ -79,6 +79,37 @@ Vandaag heb ik een eerste versie van de website gebouwd volgens het tijdlijn ide
 
 Tijdens de check-in met Unc Inc op 11 januari bleek dat zij toch wel van het idee tijdlijn af wilden, daarom ben ik opnieuw begonnen. Ook kwamen zij met een nieuw idee voor mobiel, namelijk een slideshow/carrousel en een number count die gebeurt wanneer de scores in de viewport komen. Het is mij nog niet gelukt om de carrousel meerdere keren terug te laten komen op de website, omdat ze dan allemaal tegelijk gaan. Hier ga ik de komende week aan werken.
 
+### Nummer animatie (optellen)
+
+In de HTML staan de headers, waar de optel animatie in plaatsvindt. In dit geval zoekt de JavaScript code naar de ```akhi``` attribuut. 
+
+```html
+ <h2 class="main__scores--blue value" akhi="101" id="corpScore">0</h2>
+ <h2 class="main__scores--blue value" akhi="8" id="custSatisfaction">0</h2>
+ <h2 class="main__scores--blue  value" akhi="95" id="purpDrivenClients">0</h2>
+```
+
+Hier in de roept de function de waarde van de ```data-akhi``` attribuut aan en daardoor tellen de nummers op tot dat exacte nummer.
+
+```js
+function countingAnimation(elementId) {
+  const counter = document.getElementById(elementId);
+
+  const animate = () => {
+      const value = + counter.getAttribute("data-akhi");
+      const data = + counter.innerText;
+    if(data < value) {
+      counter.innerText++;
+      setTimeout(animate, 20);
+    }else{
+      counter.innerText = value;
+    }
+  }
+  
+  animate();
+}
+```
+
 ### Uiteindelijk is dit dan het resultaat tot nu toe:
 
 ![image](https://github.com/itsValyria/the-startup-responsive-interactieve-website/assets/76444716/67532f34-faa6-4ee4-b469-a635353cea27)
